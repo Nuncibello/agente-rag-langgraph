@@ -3,7 +3,7 @@
 Agente de soporte hecho con **LangGraph**, **RAG sobre pgvector** y **derivación a una persona**, en **TypeScript**.
 Responde preguntas usando solo los documentos del negocio, cita la fuente y, si no encuentra contexto suficiente, deriva en vez de inventar.
 
-Es un proyecto chico de práctica: lleva a LangGraph y pgvector los mismos patrones que uso en producción
+Proyecto de referencia público: lleva a LangGraph y pgvector los mismos patrones que uso en producción
 en un agente de ventas por WhatsApp (clasificación de intención, respuestas basadas en datos reales y derivación a humano).
 
 ## El grafo
